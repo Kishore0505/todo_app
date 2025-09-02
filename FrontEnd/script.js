@@ -42,5 +42,5 @@ function viewTodos() {
 
 async function deleteTodo(id) {
     await fetch(`${apiUrl}/${id}`, { method: "DELETE" });
-    viewTodos(); // refresh list after deletion
+    viewTodos(); 
 }
